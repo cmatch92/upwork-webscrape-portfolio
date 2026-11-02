@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Generated demo exports
+output/
+
+# Google Cloud credentials and local environment settings
+.env
+service-account*.json
+*service-account*.json
+credentials.json

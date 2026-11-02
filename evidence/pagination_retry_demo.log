@@ -1,0 +1,7 @@
+2026-11-02 14:15:18,971 WARNING scraper_demo.scraper: Retrying scraper_demo.scraper.BooksToScrapeScraper._get_page in 1 seconds as it raised HTTPError: 503 Server Error: None for url: https://books.toscrape.com/catalogue/page-1.html.
+2026-11-02 14:15:20,342 INFO scraper_demo.scraper: Parsed page 1 with 20 products: https://books.toscrape.com/catalogue/page-1.html
+2026-11-02 14:15:21,506 INFO scraper_demo.scraper: Parsed page 2 with 20 products: https://books.toscrape.com/catalogue/page-2.html
+2026-11-02 14:15:21,507 INFO scraper_demo.scraper: Reached configured page limit (2)
+2026-11-02 14:15:21,507 INFO scraper_demo.scraper: Scrape complete: 2 pages visited, 40 products parsed
+DEMO NOTE: First 503 was injected by a local mock; the sandbox did not return this error.
+Demo summary: 40 records from 2 live sandbox pages after retry.
