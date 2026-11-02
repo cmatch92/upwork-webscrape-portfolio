@@ -53,3 +53,7 @@ Use only authorized targets; check terms, robots guidance, privacy rules, and ap
 3. [`screenshots/03_spreadsheet_import_preview.png`](screenshots/03_spreadsheet_import_preview.png) — local Excel preview for Google Sheets import; not a Google Cloud screenshot.
 
 Rendered evidence panels are based on the demo output; the retry event is locally simulated, not a reported site failure. Replace or supplement these with your own direct terminal, file-viewer, and Google Sheets captures as needed. Do not present sample metrics as client results. Keep credentials and unrelated personal information out of screenshots.
+
+## Repository
+
+Private GitHub repository: [cmatch92/upwork-webscrape-portfolio](https://github.com/cmatch92/upwork-webscrape-portfolio). Grant access to reviewers before sharing this link.
