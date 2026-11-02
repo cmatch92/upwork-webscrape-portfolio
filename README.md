@@ -12,7 +12,7 @@ The typed Python CLI targets only Books to Scrape. Pydantic validates records; b
 
 ## The Result
 
-**Sample data, verified demo (2026-11-02):** 40 records from 2 pages; CSV and JSON generated. The same 40 sandbox records were written to a new Google Sheets worksheet and read back for verification: 6 columns, 40 data rows plus a header. [Open the sample worksheet](https://docs.google.com/spreadsheets/d/1dS6cU-9XPqrgLHxGFFdFnTu7DexXBYsA_SdhEJCM0rg/edit?gid=2096370909#gid=2096370909). A five-row CSV excerpt is available in [`sample_output/books_sample.csv`](sample_output/books_sample.csv). **Sample test result:** 7 local tests passed. These are not client outcomes or guarantees.
+**Sample data, verified demo (2026-11-02):** 40 records from 2 pages; CSV and JSON generated. The same 40 sandbox records were written to a new Google Sheets worksheet and read back for verification: 6 columns, 40 data rows plus a header. The worksheet identifier and link are intentionally omitted from this portfolio. A five-row CSV excerpt is available in [`sample_output/books_sample.csv`](sample_output/books_sample.csv). **Sample test result:** 7 local tests passed. These are not client outcomes or guarantees.
 
 ## Pagination and Request Safety
 
@@ -31,7 +31,7 @@ These are polite reliability measures, not anti-bot circumvention. The project d
 Python 3.10+; internet is required for the live demo, not tests.
 
 ```powershell
-cd "C:\Users\Drip\Desktop\upwork webscrape portfolio"; py -m venv .venv
+cd "$env:USERPROFILE\Desktop\upwork webscrape portfolio"; py -m venv .venv
 .\.venv\Scripts\Activate.ps1; python -m pip install -r requirements.txt
 python run_scraper.py; pytest
 ```
@@ -40,7 +40,7 @@ Default: 2 pages, 1-second minimum delay, files in `output\`. Run `python run_sc
 
 Optional Sheets: set `GOOGLE_APPLICATION_CREDENTIALS` (private service-account JSON) and `GOOGLE_SHEETS_SPREADSHEET_ID`, then run `python run_scraper.py --google-sheets`. Never commit credentials.
 
-The requested Google spreadsheet returned HTTP 403 to the configured service account, so no cloud write or cloud screenshot is claimed. A formatted local import-ready workbook is included as `sample_output/books_sample_import_ready.xlsx`; share the destination sheet with the service-account email as Editor and retry.
+An authorized service account wrote and read back the sample rows successfully. Credentials and private spreadsheet identifiers are not included in this repository.
 
 ## Ethical/Legal Notes
 
@@ -50,9 +50,9 @@ Use only authorized targets; check terms, robots guidance, privacy rules, and ap
 
 1. [`screenshots/01_scraper_log.png`](screenshots/01_scraper_log.png) — run log with pagination; retry is clearly identified as locally simulated.
 2. [`screenshots/02_csv_json_preview.png`](screenshots/02_csv_json_preview.png) — verified sample CSV/JSON fields.
-3. [`screenshots/03_google_sheet.png`](screenshots/03_google_sheet.png) — rendered from values read back from the actual Google Sheets API. [`screenshots/03_google_sheet_browser_capture.png`](screenshots/03_google_sheet_browser_capture.png) is the direct browser UI capture.
+3. [`screenshots/03_google_sheet.png`](screenshots/03_google_sheet.png) — rendered from sample values read back from the Google Sheets API; account and spreadsheet identifiers are omitted.
 
-Rendered previews are labeled; the retry event is locally simulated, not a reported site failure. The direct Sheets UI capture may show only part of the columns due to browser viewport limits; the linked worksheet and API-verified preview show the complete schema. Do not present sample metrics as client results. Keep credentials and unrelated personal information out of screenshots.
+Rendered previews are labeled; the retry event is locally simulated, not a reported site failure. Do not present sample metrics as client results. Keep credentials, account profile images, private spreadsheet links, and unrelated personal information out of screenshots.
 
 ## Repository
 
