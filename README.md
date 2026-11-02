@@ -40,7 +40,7 @@ Default: 2 pages, 1-second minimum delay, files in `output\`. Run `python run_sc
 
 Optional Sheets: set `GOOGLE_APPLICATION_CREDENTIALS` (private service-account JSON) and `GOOGLE_SHEETS_SPREADSHEET_ID`, then run `python run_scraper.py --google-sheets`. Never commit credentials.
 
-The requested Google spreadsheet returned HTTP 403 to the configured service account, so no cloud write or cloud screenshot is claimed. A formatted local import-ready workbook is included as `sample_output/books_sample_import_ready.xlsx`; share the destination sheet with the service-account email as Editor and retry.
+The authorized service account wrote the sample rows to the private Google spreadsheet and read them back for verification. The worksheet link above is private; grant access only to intended reviewers. Credentials are not included in this repository.
 
 ## Ethical/Legal Notes
 
