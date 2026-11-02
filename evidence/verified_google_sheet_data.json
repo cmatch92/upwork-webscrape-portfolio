@@ -1,8 +1,8 @@
 {
-  "data_origin": "Books to Scrape public sandbox",
-  "verification_status": "Google Sheets API read-back verified",
-  "record_count": 40,
-  "column_count": 6,
+  "spreadsheet_title": "Leads",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1dS6cU-9XPqrgLHxGFFdFnTu7DexXBYsA_SdhEJCM0rg",
+  "worksheet_title": "demo_20261102_204145_065616",
+  "worksheet_id": 2096370909,
   "headers": [
     "title",
     "price_gbp",

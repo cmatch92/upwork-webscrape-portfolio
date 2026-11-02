@@ -2,6 +2,6 @@
 2026-11-02 14:15:00,459 INFO scraper_demo.scraper: Parsed page 2 with 20 products: https://books.toscrape.com/catalogue/page-2.html
 2026-11-02 14:15:00,459 INFO scraper_demo.scraper: Reached configured page limit (2)
 2026-11-02 14:15:00,459 INFO scraper_demo.scraper: Scrape complete: 2 pages visited, 40 products parsed
-2026-11-02 14:15:00,465 INFO scraper_demo: CSV saved to sample_output\books_20261102T201500Z.csv
-2026-11-02 14:15:00,465 INFO scraper_demo: JSON saved to sample_output\books_20261102T201500Z.json
+2026-11-02 14:15:00,465 INFO scraper_demo: CSV saved to C:\Users\Drip\Desktop\upwork webscrape portfolio\sample_output\books_20261102T201500Z.csv
+2026-11-02 14:15:00,465 INFO scraper_demo: JSON saved to C:\Users\Drip\Desktop\upwork webscrape portfolio\sample_output\books_20261102T201500Z.json
 2026-11-02 14:15:00,465 INFO scraper_demo: Demo summary: 40 records from 2 pages
